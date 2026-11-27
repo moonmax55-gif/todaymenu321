@@ -1,0 +1,6 @@
+{
+  "name": "민트 급식 알리미",
+  "description": "학교 게시판에 게시할 수 있는 다음날 급식 정보 카드 위젯",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
